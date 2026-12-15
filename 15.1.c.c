@@ -1,0 +1,27 @@
+/******************************************************************************
+
+Welcome to GDB Online.
+  GDB online is an online compiler and debugger tool for C, C++, Python, PHP, Ruby, 
+  C#, OCaml, VB, Perl, Swift, Prolog, Javascript, Pascal, COBOL, HTML, CSS, JS
+  Code, Compile, Run and Debug online from anywhere in world.
+
+*******************************************************************************/
+#include <stdio.h>
+
+int main(){
+    int m,n;
+    printf("enter the value of row and col\n");
+    scanf("%d%d",&n,&m);
+    int a[n][m];
+    for(int i=0;i<n;i++){
+        for(int j=0;j<m;j++){
+            scanf("%d\n",&a[i][j]);
+        }
+    }    
+     for(int i=0;i<n;i++){
+        for(int j=0;j<m;j++){
+            printf("%d ",a[i][j]);
+}
+}
+return 0;
+}
